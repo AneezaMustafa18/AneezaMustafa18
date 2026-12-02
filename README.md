@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080F25,45:102C59,100:087EAA&height=240&section=header&text=ANEEZA%20MUSTAFA&fontSize=55&fontColor=FFFFFF&fontAlignY=42&desc=FLUTTER%20DEVELOPER%20%7C%20WEB%20DEVELOPER&descSize=17&descAlignY=65&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080F25,45:102C59,100:087EAA&height=240&section=header&text=ANEEZA&fontSize=55&fontColor=FFFFFF&fontAlignY=42&desc=FLUTTER%20DEVELOPER%20%7C%20WEB%20DEVELOPER&descSize=17&descAlignY=65&animation=fadeIn"/>
 
 <br/>
 
