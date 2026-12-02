@@ -36,7 +36,7 @@ Hi, I'm **Aneeza** — a Flutter Developer and Web Developer passionate about bu
 🎓 BS Information Technology Student at Virtual University of Pakistan.
 
 ```dart
-class AneezaMustafa {
+class Aneeza {
   final String primaryRole = "Flutter Developer";
   final String secondaryRole = "Web Developer";
   final String education = "BS Information Technology";
