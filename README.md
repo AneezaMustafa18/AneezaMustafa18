@@ -31,7 +31,7 @@
 
 ## 01 / ABOUT ME
 
-Hi, I'm **Aneeza Mustafa** — a Flutter Developer and Web Developer passionate about building practical applications and meaningful digital experiences.
+Hi, I'm **Aneeza** — a Flutter Developer and Web Developer passionate about building practical applications and meaningful digital experiences.
 
 🎓 BS Information Technology Student at Virtual University of Pakistan.
 
